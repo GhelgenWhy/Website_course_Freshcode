@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Фонд підтримки постраждалих від війни</title>
+  <meta name="description" content="Фонд підтримки постраждалих від війни: реабілітаційний центр, робота з дітьми, психологічна та гуманітарна допомога українцям.">
+  <meta name="theme-color" content="#9ad2de">
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;800&family=Onest:wght@300;400;500;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти до основного вмісту</a>
+
+  <header class="header">
+    <div class="header__inner container">
+      <a class="logo" href="#hero" aria-label="Фонд підтримки постраждалих від війни - на початок сторінки">
+        <svg class="logo__mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+          <circle cx="32" cy="32" r="32" fill="currentColor"></circle>
+          <path fill="#fff" d="M33.9 12.5 37.3 21.9 46.9 22.3 39.6 28.6 42.1 38 33.9 32.6 25.7 38 28.2 28.6 20.9 22.3 30.5 21.9Z"></path>
+          <path fill="#fff" d="M25.7 38 12.9 58.4c5.9-1.4 11-4.7 14.6-9.5l6.4-8.9Z"></path>
+        </svg>
+      </a>
+
+      <button class="burger" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Відкрити меню">
+        <span class="burger__line"></span>
+        <span class="burger__line"></span>
+        <span class="burger__line"></span>
+      </button>
+
+      <nav class="nav" id="primary-nav" aria-label="Головна навігація">
+        <ul class="nav__list">
+          <li class="nav__item"><a class="nav__link" href="#contacts">Контакти</a></li>
+          <li class="nav__item"><a class="nav__link" href="#hero">Головна</a></li>
+          <li class="nav__item"><a class="nav__link" href="#directions">З чим ми працюємо</a></li>
+        </ul>
+        <a class="btn btn--cyan nav__cta" href="#donate">Підтримати фонд</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="hero" aria-labelledby="hero-title">
+      <div class="hero__inner container">
+        <div class="hero__content">
+          <h1 class="hero__title" id="hero-title">Фонд<br class="br-lg"> підтримки<br class="br-lg"> постраждалих<br class="br-lg"> від війни</h1>
+          <p class="hero__text">Ми хочемо допомогти кожному, хто постраждав під час війни</p>
+          <a class="btn btn--white hero__cta" href="#donate">Підтримати фонд</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="about" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <h2 class="about__title" id="about-title">Ми - фонд підтримки<br class="br-lg"> постраждалих від війни</h2>
+        <p class="about__lead">Наша мета - психологічна та гуманітарна допомога українцям</p>
+        <p class="about__note">Кожен, хто звернеться, отримає допомогу, яка у наших силах</p>
+      </div>
+    </section>
+
+    <section class="directions" id="directions" aria-labelledby="directions-title">
+      <div class="container">
+        <h2 class="visually-hidden" id="directions-title">З чим ми працюємо</h2>
+
+        <article class="card">
+          <div class="card__body">
+            <h3 class="card__title">Реабілітаційний центр</h3>
+            <p class="card__text">Ми допомагаємо людям, які постраждали знайти правильне лікування. У нашому фонді є чотири напрями: фізичної та реабілітаційної медицини, терапевтичне, неврологічне та хірургічне. Ми маємо заклади-партнери, де швидко та якісно можуть надати допомогу.</p>
+          </div>
+          <figure class="card__media">
+            <img src="assets/images/rehab.jpg" width="585" height="425" loading="lazy" alt="Чоловік із протезом ноги йде парковою алеєю на заході сонця">
+          </figure>
+        </article>
+
+        <article class="card">
+          <div class="card__body">
+            <h3 class="card__title">Робота з дітьми</h3>
+            <p class="card__text">Діти - найвразливіша частина суспільства, і їм особливо потрібна підтримка дорослих. Тому наш фонд збирає речі для дітей, проводить літні й зимові табори, майстер-класи та за потреби - дитячих психотерапевтів.</p>
+          </div>
+          <figure class="card__media">
+            <img src="assets/images/kids-cooking.jpg" width="585" height="425" loading="lazy" alt="Діти у кухарських шапочках готують їжу на майстер-класі">
+          </figure>
+        </article>
+
+        <div class="directions__action">
+          <a class="btn btn--cyan" href="#donate">Дізнатися більше</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="mission" aria-label="Наша місія">
+      <div class="mission__panel">
+        <p class="mission__text">Наша місія - щоб кожен українець мав можливість отримати допомогу й не залишився наодинці зі своїми проблемами</p>
+        <picture class="mission__media">
+          <source media="(max-width: 47.9em)" srcset="assets/images/mission-kids-mobile.png">
+          <img class="mission__image" src="assets/images/mission-kids.png" width="660" height="555" loading="lazy" alt="Дівчинка й хлопчик обіймаються">
+        </picture>
+      </div>
+    </section>
+
+    <section class="donate" id="donate" aria-labelledby="donate-title">
+      <div class="container">
+        <h2 class="donate__title" id="donate-title">Підтримайте нашу роботу!</h2>
+        <p class="donate__note">Усі ваші донати йдуть саме на роботу фонду, заробітні плати ми виплачуємо з коштів грантодавців</p>
+        <p class="donate__goal">Наша мета 10 000 000 гривень!</p>
+
+        <div class="counter" data-counter data-target="230025" role="img" aria-label="Зібрано 230 025 гривень">
+          <span class="counter__group" data-group="0">00</span>
+          <span class="counter__sep" aria-hidden="true"></span>
+          <span class="counter__group" data-group="1">230</span>
+          <span class="counter__sep" aria-hidden="true"></span>
+          <span class="counter__group" data-group="2">025</span>
+        </div>
+
+        <a class="btn btn--cyan donate__cta" href="#contacts">Дізнатися більше</a>
+      </div>
+    </section>
+
+    <section class="contacts" id="contacts" aria-labelledby="contacts-title">
+      <div class="container">
+        <div class="contacts__inner">
+          <h2 class="contacts__title" id="contacts-title">Контакти</h2>
+
+          <div class="contacts__info">
+            <div class="contacts__item">
+              <svg class="contacts__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M6.6 3.6h3l1.4 3.6-2 1.4a12 12 0 0 0 5.4 5.4l1.4-2 3.6 1.4v3a2 2 0 0 1-2.2 2A16.4 16.4 0 0 1 4.6 5.8a2 2 0 0 1 2-2.2Z"></path>
+              </svg>
+              <p class="contacts__text">Якщо у вас виникають питання - телефонуйте за номером
+                <a class="contacts__phone" href="tel:+380987654321">0-987-654-321</a>
+              </p>
+            </div>
+
+            <div class="contacts__item">
+              <div class="contacts__socials">
+                <a class="contacts__social" href="#contacts" aria-label="Написати в Telegram">
+                  <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" d="M21 4 3 10.6l5.4 2.1L19 6.5l-7.6 8.3.3 4.4 2.7-3 3.6 2.4Z"></path>
+                  </svg>
+                </a>
+                <a class="contacts__social" href="#contacts" aria-label="Написати у Viber">
+                  <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" d="M12 3.2c-4.9 0-8.4 3.3-8.4 7.7 0 2.4 1 4.4 2.7 5.7l-.5 3.4 3-1.5c1 .3 2.1.4 3.2.4 4.9 0 8.4-3.3 8.4-7.7S16.9 3.2 12 3.2Z"></path>
+                    <path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" d="M9.4 8.6c.9 1.9 2.4 3.2 4.4 3.9"></path>
+                  </svg>
+                </a>
+              </div>
+              <p class="contacts__text">Або пишіть нам у чат-бот</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="subscribe">
+          <img class="subscribe__art" src="assets/images/envelope.png" width="541" height="348" loading="lazy" alt="Ілюстрація: конверт із листами">
+          <form class="subscribe__form" novalidate>
+            <h3 class="subscribe__title">Щоб дізнаватися усі новини фестивалю, підпишися на нашу розсилку</h3>
+            <div class="subscribe__fields">
+              <label class="field">
+                <span class="visually-hidden">Ваше ім'я</span>
+                <input class="field__input" type="text" name="name" placeholder="Ім'я" autocomplete="given-name" required>
+              </label>
+              <label class="field">
+                <span class="visually-hidden">Ваш емейл</span>
+                <input class="field__input" type="email" name="email" placeholder="Емеїл" autocomplete="email" required>
+              </label>
+            </div>
+            <button class="btn btn--cyan subscribe__submit" type="submit">Підписатися</button>
+            <p class="subscribe__status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
