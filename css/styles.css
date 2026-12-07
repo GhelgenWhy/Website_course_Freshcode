@@ -939,7 +939,7 @@ input {
   }
 
   .donate {
-    padding-block-start: 5rem;
+    padding-block: 5rem 3.5rem;
   }
 
   .donate__title {
